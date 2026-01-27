@@ -3,7 +3,7 @@ const readline = require('readline')
 
 const BOT_CONFIG = {
   host: 'mc.craftlime.net', 
-  username: 'TayLanPoT', 
+  username: 'TaylosAFK', 
   version: '1.20.1',         
 }
 
@@ -126,4 +126,5 @@ bot.on('message', (jsonMsg) => {
 })
 
 bot.on('error', (err) => console.log('❌ Hata:', err))
+
 bot.on('kicked', (reason) => console.log('❌ Bot atıldı:', reason))
